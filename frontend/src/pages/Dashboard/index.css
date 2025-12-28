@@ -1,0 +1,310 @@
+/* Dashboard页面样式 */
+.dashboard-container {
+  padding: 20px;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 120px);
+}
+
+/* 页面标题和操作栏 */
+.dashboard-header {
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 控制区域样式 */
+.dashboard-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* 时间范围控制样式 */
+.time-range-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* 筛选条件控制样式 */
+.filter-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .dashboard-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .time-range-controls,
+  .filter-controls {
+    justify-content: flex-end;
+  }
+  
+  .filter-controls {
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .time-range-controls {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  
+  .filter-controls .ant-select {
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+  
+  .filter-controls .refresh-btn {
+    margin-left: 0 !important;
+    width: 100%;
+  }
+}
+
+.refresh-btn {
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.refresh-btn:hover {
+  background-color: #40a9ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+/* 三栏布局 */
+.dashboard-layout {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 200px);
+  overflow: hidden;
+}
+
+/* 左侧面板 (25%宽度) */
+.left-panel {
+  flex: 0 0 25%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+}
+
+/* KPI卡片容器 */
+.kpi-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* KPI卡片样式 */
+.kpi-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s;
+}
+
+.kpi-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+/* 中部面板 (50%宽度) */
+.middle-panel {
+  flex: 0 0 50%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 图表卡片样式 */
+.chart-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.chart-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 图表容器样式 */
+.chart-container {
+  width: 100%;
+  height: 100%;
+}
+
+/* 图表行布局 */
+.chart-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+/* 右侧面板 (25%宽度) */
+.right-panel {
+  flex: 0 0 25%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 实时事件列表样式 */
+.event-item {
+  border-bottom: 1px solid #f0f0f0;
+  padding: 12px 0;
+  transition: all 0.3s;
+}
+
+.event-item:hover {
+  background-color: #fafafa;
+}
+
+.event-content {
+  flex: 1;
+}
+
+.event-text {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.event-time {
+  font-size: 12px;
+  color: #999;
+}
+
+/* 加载状态样式 */
+.chart-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 12px;
+  color: #666;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .dashboard-layout {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .left-panel,
+  .middle-panel,
+  .right-panel {
+    flex: 1 1 auto;
+    width: 100%;
+  }
+  
+  .chart-row {
+    flex-direction: column;
+  }
+  
+  .chart-row .chart-card {
+    width: 100% !important;
+    margin-right: 0 !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 12px;
+  }
+  
+  .dashboard-header {
+    padding: 12px;
+  }
+  
+  .left-panel,
+  .middle-panel,
+  .right-panel {
+    padding: 12px;
+  }
+  
+  .chart-container {
+    height: 200px !important;
+  }
+}
+
+/* 滚动条样式 */
+.dashboard-layout .left-panel::-webkit-scrollbar,
+.dashboard-layout .middle-panel::-webkit-scrollbar,
+.dashboard-layout .right-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dashboard-layout .left-panel::-webkit-scrollbar-track,
+.dashboard-layout .middle-panel::-webkit-scrollbar-track,
+.dashboard-layout .right-panel::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.dashboard-layout .left-panel::-webkit-scrollbar-thumb,
+.dashboard-layout .middle-panel::-webkit-scrollbar-thumb,
+.dashboard-layout .right-panel::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.dashboard-layout .left-panel::-webkit-scrollbar-thumb:hover,
+.dashboard-layout .middle-panel::-webkit-scrollbar-thumb:hover,
+.dashboard-layout .right-panel::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* 图表标题样式 */
+.ant-card-head-title {
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+}
+
+/* KPI卡片标题样式 */
+.ant-statistic-title {
+  color: #666;
+  font-size: 14px;
+}
+
+/* 实时事件列表标题样式 */
+.event-list-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #333;
+}

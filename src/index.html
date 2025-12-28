@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBI - 智能数据分析平台</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="chatbi-container">
+        <header class="chatbi-header">
+            <h1>ChatBI</h1>
+            <p>智能数据分析平台</p>
+        </header>
+        
+        <main class="chatbi-main">
+            <div class="chat-and-chart">
+                <div class="chat-history" id="chatHistory">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>您好！我是ChatBI助手，很高兴为您提供数据分析服务。</p>
+                            <p>您可以问我关于销售数据、用户行为、趋势分析等问题。</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chart-container" id="chartContainer">
+                    <canvas id="dataChart" width="400" height="200"></canvas>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <input type="text" id="userInput" placeholder="请输入您的问题..." autocomplete="off">
+                <button id="voiceButton" class="voice-btn" title="语音输入">🎤</button>
+                <button id="sendButton">发送</button>
+            </div>
+        </main>
+        
+        <footer class="chatbi-footer">
+            <p>&copy; 2025 ChatBI - 智能数据分析平台</p>
+        </footer>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

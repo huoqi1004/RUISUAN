@@ -1,0 +1,96 @@
+/* 注册页面样式 */
+.register-container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.register-content {
+  width: 100%;
+  height: 100vh;
+}
+
+.register-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  border: none;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.register-header .ant-typography {
+  margin: 0;
+  padding: 0;
+}
+
+.register-header .ant-typography:nth-child(1) {
+  color: #1890ff;
+  margin-bottom: 8px;
+}
+
+.register-button-group {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-button-group .ant-btn {
+  height: 40px;
+  font-size: 16px;
+  font-weight: 500;
+  background: #1890ff;
+  border-color: #1890ff;
+}
+
+.register-button-group .ant-btn:hover {
+  background: #40a9ff;
+  border-color: #40a9ff;
+}
+
+.register-login-link {
+  text-align: center;
+  margin-top: 8px;
+  color: #666;
+}
+
+.login-link {
+  color: #1890ff;
+  margin-left: 4px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.login-link:hover {
+  color: #40a9ff;
+  text-decoration: underline;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .register-card {
+    padding: 20px;
+  }
+  
+  .register-header {
+    margin-bottom: 20px;
+  }
+  
+  .register-header .ant-typography:nth-child(1) {
+    font-size: 20px;
+  }
+  
+  .register-header .ant-typography:nth-child(2) {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,649 @@
+/* Analysis页面样式 */
+.analysis-container {
+  padding: 20px;
+  background-color: #f0f2f5;
+  min-height: calc(100vh - 120px);
+}
+
+/* 页面标题 */
+.analysis-header {
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 分析类型标签页 */
+.analysis-tabs {
+  background: white;
+  padding: 0 20px;
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.analysis-tabs .ant-tabs-nav {
+  margin: 0;
+}
+
+.analysis-tabs .ant-tabs-tab {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 16px 24px;
+}
+
+.analysis-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1890ff;
+  font-weight: 600;
+}
+
+.analysis-tabs .ant-tabs-ink-bar {
+  background-color: #1890ff;
+}
+
+/* 内容区域 */
+.analysis-content {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 240px);
+  overflow: hidden;
+}
+
+/* 左侧配置面板 */
+.left-panel {
+  flex: 0 0 30%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+}
+
+/* 右侧结果面板 */
+.right-panel {
+  flex: 0 0 70%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 配置卡片 */
+.config-card {
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.config-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 结果概览卡片 */
+.result-overview-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.result-overview-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 结果概览 */
+.result-overview {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* 概览项 */
+.overview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.overview-item .ant-typography {
+  margin: 0;
+}
+
+/* 图表卡片 */
+.chart-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  transition: all 0.3s;
+  margin-bottom: 16px;
+  flex: 0 0 auto;
+}
+
+.chart-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 图表容器 */
+.chart-container {
+  width: 100%;
+  height: 400px;
+  margin: 0;
+}
+
+/* 图表操作 */
+.chart-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.chart-actions .ant-btn {
+  padding: 4px 12px;
+  font-size: 12px;
+}
+
+/* 图表加载状态 */
+.chart-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  gap: 12px;
+  color: #666;
+}
+
+/* 分析解释卡片 */
+.analysis-explanation-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  transition: all 0.3s;
+  margin-bottom: 16px;
+  flex: 0 0 auto;
+}
+
+.analysis-explanation-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 底部操作区 */
+.analysis-footer {
+  background: white;
+  padding: 20px;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 20px;
+}
+
+/* 页脚操作按钮 */
+.footer-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.footer-actions .ant-btn {
+  font-size: 14px;
+  padding: 8px 24px;
+}
+
+/* 表单样式 */
+.config-card .ant-form {
+  margin: 0;
+}
+
+.config-card .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.config-card .ant-form-item-label {
+  padding-bottom: 8px;
+}
+
+.config-card .ant-form-item-label > label {
+  font-weight: 500;
+  color: #333;
+}
+
+/* 选择器样式 */
+.config-card .ant-select {
+  width: 100%;
+}
+
+/* 日期选择器样式 */
+.config-card .ant-picker {
+  width: 100%;
+}
+
+/* 按钮样式 */
+.config-card .ant-btn-primary {
+  background-color: #1890ff;
+  border-color: #1890ff;
+  width: 100%;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.config-card .ant-btn-primary:hover {
+  background-color: #40a9ff;
+  border-color: #40a9ff;
+}
+
+/* 空状态样式 */
+.empty-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  gap: 12px;
+  color: #999;
+}
+
+/* 响应式设计 */
+@media (max-width: 1200px) {
+  .analysis-content {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .left-panel, .right-panel {
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .analysis-container {
+    padding: 12px;
+  }
+  
+  .analysis-header {
+    padding: 12px;
+  }
+  
+  .analysis-tabs {
+    padding: 0 12px;
+  }
+  
+  .analysis-tabs .ant-tabs-tab {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+  
+  .left-panel, .right-panel {
+    padding: 12px;
+  }
+  
+  .chart-container {
+    height: 300px;
+  }
+  
+  .chart-loading {
+    height: 300px;
+  }
+  
+  .analysis-footer {
+    padding: 12px;
+  }
+  
+  .footer-actions {
+    flex-direction: column;
+  }
+  
+  .footer-actions .ant-btn {
+    width: 100%;
+  }
+  
+  .chart-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}
+
+/* 不同分析类型的特殊样式 */
+/* 预测模型 */
+.prediction-result {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+.prediction-result h4 {
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.prediction-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.prediction-stat {
+  text-align: center;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.prediction-stat .ant-typography {
+  margin: 0;
+}
+
+/* 多维度对比 */
+.multi-dimension-result {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+.dimension-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+.dimension-item {
+  flex: 1 1 calc(50% - 8px);
+  min-width: 200px;
+}
+
+/* 聚类分析 */
+.clustering-result {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+.cluster-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.cluster-item {
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+  border-left: 4px solid #1890ff;
+}
+
+.cluster-item.cluster-1 {
+  border-left-color: #1890ff;
+}
+
+.cluster-item.cluster-2 {
+  border-left-color: #52c41a;
+}
+
+.cluster-item.cluster-3 {
+  border-left-color: #faad14;
+}
+
+.cluster-item.cluster-4 {
+  border-left-color: #f5222d;
+}
+
+.cluster-item.cluster-5 {
+  border-left-color: #722ed1;
+}
+
+.cluster-item h5 {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.cluster-item .ant-typography {
+  margin: 0;
+}
+
+/* 结果表格 */
+.result-table {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+/* 分析报告 */
+.analysis-report {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+.report-section {
+  margin-bottom: 24px;
+}
+
+.report-section:last-child {
+  margin-bottom: 0;
+}
+
+.report-section h4 {
+  margin-bottom: 16px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-section .ant-typography {
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* 分析建议 */
+.analysis-suggestions {
+  background: #f6ffed;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+  border-left: 4px solid #52c41a;
+}
+
+.suggestion-item {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.suggestion-item:last-child {
+  margin-bottom: 0;
+}
+
+.suggestion-item .anticon {
+  color: #52c41a;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+/* 数据导出样式 */
+.export-modal .ant-modal-body {
+  padding: 24px;
+}
+
+.export-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.export-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.export-option:hover {
+  background: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.export-option.active {
+  background: rgba(24, 144, 255, 0.1);
+  border: 1px solid #1890ff;
+}
+
+.export-option .ant-radio {
+  margin: 0;
+}
+
+.export-option-info {
+  flex: 1;
+}
+
+.export-option-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.export-option-description {
+  font-size: 12px;
+  color: #666;
+}
+
+/* 分享报告样式 */
+.share-modal .ant-modal-body {
+  padding: 24px;
+}
+
+.share-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.share-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #fafafa;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.share-option:hover {
+  background: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.share-option .anticon {
+  font-size: 24px;
+  color: #1890ff;
+}
+
+.share-option-info {
+  flex: 1;
+}
+
+.share-option-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.share-option-description {
+  font-size: 14px;
+  color: #666;
+}
+
+/* 保存配置样式 */
+.save-config-modal .ant-modal-body {
+  padding: 24px;
+}
+
+.save-config-form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.save-config-form .ant-form-item {
+  margin-bottom: 20px;
+}
+
+/* 加载动画 */
+.loading-spinner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #666;
+}
+
+/* 错误状态 */
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #f5222d;
+  padding: 24px;
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.error-state .anticon {
+  font-size: 32px;
+}
+
+/* 成功状态 */
+.success-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #52c41a;
+  padding: 24px;
+  background: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.success-state .anticon {
+  font-size: 32px;
+}

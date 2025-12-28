@@ -1,0 +1,50 @@
+{
+  "name": "chatbi",
+  "version": "1.0.0",
+  "description": "Conversational Business Intelligence platform",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "mocha tests/unit/**/*.test.js tests/integration/**/*.test.js",
+    "test:unit": "mocha tests/unit/**/*.test.js",
+    "test:integration": "mocha tests/integration/**/*.test.js",
+    "test:performance": "mocha tests/performance/**/*.test.js"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "sinon": "^21.0.1",
+    "supertest": "^7.1.4"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.11.0",
+    "bcryptjs": "^2.4.3",
+    "chart.js": "^4.4.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "http-proxy-middleware": "^2.0.6",
+    "ioredis": "^5.3.2",
+    "jsonwebtoken": "^9.0.2",
+    "kafkajs": "^2.2.4",
+    "mathjs": "^12.4.0",
+    "ml-kmeans": "^4.0.1",
+    "ml-pca": "^4.0.1",
+    "ml-regression": "^5.0.0",
+    "mysql2": "^3.6.0",
+    "node-cron": "^3.0.2",
+    "openai": "^4.12.4",
+    "uuid": "^9.0.1",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1",
+    "ws": "^8.14.2"
+  },
+  "keywords": [
+    "chatbi",
+    "business-intelligence",
+    "data-analysis",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "MIT"
+}
